@@ -1,0 +1,18 @@
+﻿@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage
+@{
+    Layout = null;
+    var title = Model.Value<string>("title");
+    var bodyText = Model.Value<Microsoft.AspNetCore.Html.IHtmlContent>("bodyText");
+}
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>@title</title>
+</head>
+<body>
+    <h1>@Model.Value("title")</h1>
+    <div>@Model.Value("bodyText")</div>
+</body>
+</html>
